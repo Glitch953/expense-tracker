@@ -1,0 +1,6 @@
+__pycache__/
+*.spec
+build/
+dist/
+*.db
+.pytest_cache/
